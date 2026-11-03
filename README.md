@@ -1,97 +1,45 @@
-# 🚀 Projet RCUN
+# SÈRÈ – La tontine à l'ère du numérique
 
-## 🧩 Présentation
+**Sèrè** est une plateforme numérique qui vise à moderniser la pratique de la tontine en Guinée en facilitant la gestion des cotisations, le suivi des contributions et l'organisation des groupes d'épargne.
 
-*RCUN (Réseau des Communautés Universitaires Nationales)* est un projet numérique visant à connecter les étudiants, enseignants et administrations des universités guinéennes au sein d’une plateforme unique.  
-Il facilite la *communication, le **partage de ressources pédagogiques* et la *collaboration interuniversitaire* à travers des outils modernes et accessibles à tous.
+Notre ambition est de rendre l'épargne collective plus simple, plus transparente et plus accessible grâce au numérique.
 
----
+## 🎯 Objectifs du projet
 
-## 📚 Objectifs du projet
+- Digitaliser la gestion des tontines.
+- Faciliter le suivi des cotisations des membres.
+- Améliorer la transparence dans la gestion des fonds.
+- Simplifier l'organisation et le suivi des groupes.
+- Favoriser l'inclusion financière grâce aux solutions numériques.
 
-- Favoriser la *mise en réseau* entre les différentes universités.  
-- Créer une *base de données centralisée* des ressources académiques.  
-- Promouvoir l’*innovation numérique dans l’enseignement supérieur*.  
-- Simplifier les *procédures administratives et pédagogiques*.  
+## ✨ Fonctionnalités envisagées
 
----
+- Création et gestion de groupes de tontine.
+- Inscription et gestion des membres.
+- Suivi des cotisations.
+- Consultation de l'historique des contributions.
+- Suivi des tours de réception des fonds.
+- Notifications et rappels de paiement.
 
-## ⚙ Fonctionnalités principales
+## 🛠️ Technologies utilisées
 
-- 🔹 Espace étudiant (profil, emploi du temps, résultats, messagerie).  
-- 🔹 Espace enseignant (cours, notes, communication).  
-- 🔹 Tableau de bord administratif.  
-- 🔹 Forum d’échange entre universités.  
-- 🔹 Accès aux ressources (PDF, vidéos, articles).  
-
----
-
-## 🧠 Étude de faisabilité
-
-### Faisabilité technique
 Le projet est réalisable avec des outils web modernes :
 - *Frontend :* HTML, CSS, Tailwind CSS, React.js  
 - *Backend :* Node.js / Express.js  
-- *Base de données :* MySQL ou MongoDB  
-- *Hébergement :* Cloud (ex : Render, Vercel, ou AWS)
+- *Base de données :* MySQL ou MongoDB 
 
-### Faisabilité économique
-- Coût modéré grâce aux technologies open-source.  
-- Possibilité d’appui financier par le *Ministère de l’Enseignement Supérieur* ou des ONG tech locales.
+## 📌 État du projet
 
-### Faisabilité sociale
-- Adoption facile par les étudiants et enseignants.  
-- Forte utilité sociale et académique.  
+🚧 Projet en cours de développement.
 
----
+## 🌍 Notre vision
 
-## 🌍 Impacts attendus
+Faire de Sèrè une solution numérique de référence pour moderniser l'épargne collective en Guinée et, à terme, dans toute l'Afrique.
 
-- Amélioration de la *communication interuniversitaire*.  
-- Accès élargi à l’information et aux ressources pédagogiques.  
-- Réduction des inégalités numériques entre universités.  
-- Encouragement de la *transformation digitale* de l’enseignement.  
+## 👥 Équipe
+
+Projet développé dans le cadre d'une initiative entrepreneuriale et technologique.
 
 ---
 
-## ⚠ Risques et limites
-
-- Faible connectivité Internet dans certaines zones.  
-- Résistance au changement des pratiques administratives.  
-- Nécessité d’une *formation* des utilisateurs.  
-
----
-
-## 🔮 Perspectives d’évolution
-
-- Ajout d’une *application mobile RCUN*.  
-- Intégration d’un *système de visio-conférence intégré*.  
-- Mise en place d’une *intelligence artificielle éducative* (assistant d’étude).  
-- Extension du réseau à d’autres pays africains francophones.  
-
----
-
-## 👩🏽‍💻 Équipe du projet
-
-- *Chef de projet :* Tiguidanké Tounkara  
-- *Développeurs :* Équipe RCUN Tech  
-- *Partenaires :* IST Mamou – ONG Cercle Hijab – ANSUTEN  
-
----
-
-## 🪪 Licence
-
-Ce projet est distribué sous licence *MIT*.  
-Vous êtes libre de le réutiliser, le modifier et le partager avec mention de la source.
-
----
-
-## 💬 Contact
-
-📧 Email : contact@rcun.org  
-🌐 Site web : [www.rcun.org](https://www.rcun.org) (à venir)  
-📍 Guinée Conakry  
-
----
-
-> “L’éducation connectée, un pas vers l’avenir.”
+**Sèrè – Épargner ensemble, autrement.**
